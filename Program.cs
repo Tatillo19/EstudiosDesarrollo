@@ -6,7 +6,7 @@ using MySql.Data.MySqlClient;
 class Program {
     static void Main(string[] args) {
         string rutaCsv = "Data/indie-games-developers.csv";
-        string connectionString = "Server=localhost;Database=ESTUDIOSDESARROLLO;User ID=raul;Password=;";
+        string connectionString = "Server=localhost;Database=ESTUDIOSDESARROLLO;User ID=root;Password=admin;";
 
         // Comprobamos que el archivo exista antes de empezar
         if (!File.Exists(rutaCsv)) {
