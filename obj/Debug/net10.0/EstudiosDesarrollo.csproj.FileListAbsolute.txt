@@ -34,3 +34,4 @@ C:\Users\tatil\OneDrive\Escritorio\2º FP DAM3\Acceso a Datos\2ºTrimestre\Estud
 C:\Users\tatil\OneDrive\Escritorio\2º FP DAM3\Acceso a Datos\2ºTrimestre\EstudiosDesarrollo\obj\Debug\net10.0\EstudiosDesarrollo.pdb
 C:\Users\tatil\OneDrive\Escritorio\2º FP DAM3\Acceso a Datos\2ºTrimestre\EstudiosDesarrollo\obj\Debug\net10.0\EstudiosDesarrollo.genruntimeconfig.cache
 C:\Users\tatil\OneDrive\Escritorio\2º FP DAM3\Acceso a Datos\2ºTrimestre\EstudiosDesarrollo\obj\Debug\net10.0\ref\EstudiosDesarrollo.dll
+C:\Users\tatil\OneDrive\Escritorio\2º FP DAM3\Acceso a Datos\2ºTrimestre\EstudiosDesarrollo\obj\Debug\net10.0\EstudiosDesarrollo.sourcelink.json

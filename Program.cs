@@ -23,11 +23,6 @@ class Program {
 
             // Empezamos en 1 para saltar la primera fila de títulos
             for (int i = 1; i < lineas.Length; i++) {
-                // Si la línea está vacía, pasamos a la siguiente
-                if (lineas[i].Trim() == "") {
-                    continue;
-                }
-
                 List<string> campos = TrocearLineaCsv(lineas[i]);
 
                 // Cogemos solo los datos que nos interesan (saltamos Area y Notes)
